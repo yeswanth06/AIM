@@ -657,9 +657,9 @@ This project is licensed under the **MIT License** - see the LICENSE file for de
 
 ## 👤 Author
 
-**Hruday Kalluri**
-- GitHub: [@hrudaydevroy](https://github.com/hrudaydevroy)
-- Email: hrudaydevroy@gmail.com
+**Kallempudi Yeswanth**
+- GitHub:https://github.com/yeswanth06
+- Email: yashyeswanth06@gmail.com
 
 ---
 
